@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://maven.apache.org/POM/4.0.0"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>se.dms.diarium.assets</groupId>
+        <artifactId>dms-assets-parent</artifactId>
+        <version>1.0.0</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>dms-assets-package</artifactId>
+    <packaging>zip</packaging>
+    <name>DMS assets package</name>
+    <description>DMS Diarium Nuxeo assets package project</description>
+
+    <dependencies>
+        <!-- Base distribution(s) for the MP -->
+        <dependency>
+            <groupId>org.nuxeo.ecm.distribution</groupId>
+            <artifactId>nuxeo-nxr-server</artifactId>
+            <type>zip</type>
+            <scope>provided</scope>
+        </dependency>
+
+        <!-- Additional bundles to be deployed by the MP -->
+        <dependency>
+            <groupId>se.dms.diarium.assets</groupId>
+            <artifactId>dms-assets-core</artifactId>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.nuxeo.build</groupId>
+                <artifactId>ant-assembly-maven-plugin</artifactId>
+                <configuration>
+                    <buildFiles>
+                        <buildFile>${basedir}/src/main/assemble/assembly.xml</buildFile>
+                    </buildFiles>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
+
+</project>

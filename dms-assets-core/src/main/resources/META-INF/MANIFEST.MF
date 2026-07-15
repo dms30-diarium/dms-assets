@@ -1,0 +1,8 @@
+Bundle-ActivationPolicy: lazy
+Bundle-ClassPath: .
+Manifest-Version: 1.0
+Bundle-Vendor: se.dms.diarium.assets
+Bundle-Version: 1.0.0
+Bundle-Name: dms-assets-core
+Bundle-ManifestVersion: 2
+Bundle-SymbolicName: se.dms.diarium.assets.dms-assets-core;singleton=true
